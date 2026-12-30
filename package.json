@@ -1,0 +1,25 @@
+{
+  "name": "eslint-plugin-jsx-prop-shorthand",
+  "version": "1.0.0",
+  "description": "ESLint rule that rewrites foo={foo} as {...{ foo }}",
+  "license": "MIT",
+  "main": "index.js",
+  "files": [
+    "index.js"
+  ],
+  "repository": "github:dsernst/eslint-plugin-jsx-prop-shorthand",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "peerDependencies": {
+    "eslint": ">=8"
+  },
+  "devDependencies": {
+    "eslint": "^9"
+  },
+  "prettier": {
+    "semi": false,
+    "singleQuote": true,
+    "printWidth": 100
+  }
+}
