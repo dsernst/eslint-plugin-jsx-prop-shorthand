@@ -12,7 +12,7 @@ All such props on an element are merged into one spread. `key` and `ref` are lef
 ## Setup
 
 ```sh
-npm i -D github:dsernst/eslint-plugin-jsx-prop-shorthand
+npm i -D eslint-plugin-jsx-prop-shorthand
 ```
 
 ```js
