@@ -1,6 +1,6 @@
 {
   "name": "eslint-plugin-jsx-prop-shorthand",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "ESLint rule that rewrites foo={foo} as {...{ foo }}",
   "license": "MIT",
   "main": "index.js",
